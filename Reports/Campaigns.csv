@@ -1,0 +1,6 @@
+Campaign_ID,Name,Type,Start_Date,End_Date,Target_Amount
+1,Education Initiative,Education,2023-01-01,2023-06-01,20965
+2,Health Initiative,Health,2023-02-01,2023-07-01,34538
+3,Environment Initiative,Environment,2023-03-01,2023-08-01,15056
+4,Food Initiative,Food,2023-04-01,2023-09-01,42482
+5,Shelter Initiative,Shelter,2023-05-01,2023-10-01,18110

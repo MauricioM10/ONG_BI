@@ -1,0 +1,11 @@
+Project_ID,Name,Campaign_ID,Location,Type,Estimated_Cost,Status
+1,Project A,3,New Jasonview,Supplies,6678,In Progress
+2,Project B,1,West Nicole,Supplies,8242,In Progress
+3,Project C,5,West Justin,Supplies,9636,Planned
+4,Project D,2,Bassport,Infrastructure,6059,In Progress
+5,Project E,3,Lake Lisaport,Infrastructure,11668,Planned
+6,Project F,1,East Josephville,Workshops,18471,Planned
+7,Project G,2,West Juan,Infrastructure,14914,In Progress
+8,Project H,2,Lake Matthew,Supplies,16506,In Progress
+9,Project I,4,Williamview,Supplies,8157,In Progress
+10,Project J,5,North Cynthiaview,Infrastructure,10915,Completed
